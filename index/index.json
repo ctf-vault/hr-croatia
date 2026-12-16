@@ -5,120 +5,120 @@
         {
           "divisions": [],
           "name": "FortID 2023",
-          "path": "competitions/fortid/2023",
+          "path": "competitions/fortid-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-001",
+                  "id": "fortid-ctf-2023-main-crypto-001",
                   "name": "Baby_Shuffle",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/001-baby-shuffle",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/001-baby-shuffle",
                   "slug": "001-baby-shuffle"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-002",
+                  "id": "fortid-ctf-2023-main-crypto-002",
                   "name": "Classical_Conundrum",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/002-classical-conundrum",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/002-classical-conundrum",
                   "slug": "002-classical-conundrum"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-003",
+                  "id": "fortid-ctf-2023-main-crypto-003",
                   "name": "Custom_Cipher",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/003-custom-cipher",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/003-custom-cipher",
                   "slug": "003-custom-cipher"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-004",
+                  "id": "fortid-ctf-2023-main-crypto-004",
                   "name": "Memory_Safe_ECDSA",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/004-memory-safe-ecdsa",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/004-memory-safe-ecdsa",
                   "slug": "004-memory-safe-ecdsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-005",
+                  "id": "fortid-ctf-2023-main-crypto-005",
                   "name": "Perfect_Secrecy",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/005-perfect-secrecy",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/005-perfect-secrecy",
                   "slug": "005-perfect-secrecy"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2023-main-crypto-006",
+                  "id": "fortid-ctf-2023-main-crypto-006",
                   "name": "Random_Keys",
-                  "path": "competitions/fortid/2023/rounds/main/crypto/006-random-keys",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/crypto/006-random-keys",
                   "slug": "006-random-keys"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2023-main-pwn-001",
+                  "id": "fortid-ctf-2023-main-pwn-001",
                   "name": "An_Average_Challenge",
-                  "path": "competitions/fortid/2023/rounds/main/pwn/001-an-average-challenge",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/pwn/001-an-average-challenge",
                   "slug": "001-an-average-challenge"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2023-main-pwn-002",
+                  "id": "fortid-ctf-2023-main-pwn-002",
                   "name": "Do_You_Still_Feel_Lucky",
-                  "path": "competitions/fortid/2023/rounds/main/pwn/002-do-you-still-feel-lucky",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/pwn/002-do-you-still-feel-lucky",
                   "slug": "002-do-you-still-feel-lucky"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2023-main-pwn-003",
+                  "id": "fortid-ctf-2023-main-pwn-003",
                   "name": "Math_is_hard",
-                  "path": "competitions/fortid/2023/rounds/main/pwn/003-math-is-hard",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/pwn/003-math-is-hard",
                   "slug": "003-math-is-hard"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2023-main-pwn-004",
+                  "id": "fortid-ctf-2023-main-pwn-004",
                   "name": "Poke_and_Peek",
-                  "path": "competitions/fortid/2023/rounds/main/pwn/004-poke-and-peek",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/pwn/004-poke-and-peek",
                   "slug": "004-poke-and-peek"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2023-main-rev-001",
+                  "id": "fortid-ctf-2023-main-rev-001",
                   "name": "Baby_Flag_Checker",
-                  "path": "competitions/fortid/2023/rounds/main/rev/001-baby-flag-checker",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/rev/001-baby-flag-checker",
                   "slug": "001-baby-flag-checker"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2023-main-rev-002",
+                  "id": "fortid-ctf-2023-main-rev-002",
                   "name": "Balanced",
-                  "path": "competitions/fortid/2023/rounds/main/rev/002-balanced",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/rev/002-balanced",
                   "slug": "002-balanced"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2023-main-rev-003",
+                  "id": "fortid-ctf-2023-main-rev-003",
                   "name": "Free_Flag",
-                  "path": "competitions/fortid/2023/rounds/main/rev/003-free-flag",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/rev/003-free-flag",
                   "slug": "003-free-flag"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2023-main-rev-004",
+                  "id": "fortid-ctf-2023-main-rev-004",
                   "name": "Work_of_Art",
-                  "path": "competitions/fortid/2023/rounds/main/rev/004-work-of-art",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/rev/004-work-of-art",
                   "slug": "004-work-of-art"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2023-main-web-001",
+                  "id": "fortid-ctf-2023-main-web-001",
                   "name": "No_admin_no_problem",
-                  "path": "competitions/fortid/2023/rounds/main/web/001-no-admin-no-problem",
+                  "path": "competitions/fortid-ctf/2023/rounds/main/web/001-no-admin-no-problem",
                   "slug": "001-no-admin-no-problem"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/fortid/2023/rounds/main"
+              "path": "competitions/fortid-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -126,183 +126,183 @@
         {
           "divisions": [],
           "name": "FortID 2024",
-          "path": "competitions/fortid/2024",
+          "path": "competitions/fortid-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-001",
+                  "id": "fortid-ctf-2024-main-crypto-001",
                   "name": "Cursed_Decryption",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/001-cursed-decryption",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/001-cursed-decryption",
                   "slug": "001-cursed-decryption"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-002",
+                  "id": "fortid-ctf-2024-main-crypto-002",
                   "name": "Fence_Building",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/002-fence-building",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/002-fence-building",
                   "slug": "002-fence-building"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-003",
+                  "id": "fortid-ctf-2024-main-crypto-003",
                   "name": "Kung_Fu_Cipher",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/003-kung-fu-cipher",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/003-kung-fu-cipher",
                   "slug": "003-kung-fu-cipher"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-004",
+                  "id": "fortid-ctf-2024-main-crypto-004",
                   "name": "Pianists_Cipher",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/004-pianists-cipher",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/004-pianists-cipher",
                   "slug": "004-pianists-cipher"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-005",
+                  "id": "fortid-ctf-2024-main-crypto-005",
                   "name": "School_Essay",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/005-school-essay",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/005-school-essay",
                   "slug": "005-school-essay"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-006",
+                  "id": "fortid-ctf-2024-main-crypto-006",
                   "name": "University_Paper",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/006-university-paper",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/006-university-paper",
                   "slug": "006-university-paper"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2024-main-crypto-007",
+                  "id": "fortid-ctf-2024-main-crypto-007",
                   "name": "Wikipedia_Signatures",
-                  "path": "competitions/fortid/2024/rounds/main/crypto/007-wikipedia-signatures",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/crypto/007-wikipedia-signatures",
                   "slug": "007-wikipedia-signatures"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2024-main-misc-001",
+                  "id": "fortid-ctf-2024-main-misc-001",
                   "name": "Locking_Mechanism",
-                  "path": "competitions/fortid/2024/rounds/main/misc/001-locking-mechanism",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/misc/001-locking-mechanism",
                   "slug": "001-locking-mechanism"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2024-main-misc-002",
+                  "id": "fortid-ctf-2024-main-misc-002",
                   "name": "Tower_of_Babel",
-                  "path": "competitions/fortid/2024/rounds/main/misc/002-tower-of-babel",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/misc/002-tower-of-babel",
                   "slug": "002-tower-of-babel"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2024-main-misc-003",
+                  "id": "fortid-ctf-2024-main-misc-003",
                   "name": "Unfair_Camera_Wire",
-                  "path": "competitions/fortid/2024/rounds/main/misc/003-unfair-camera-wire",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/misc/003-unfair-camera-wire",
                   "slug": "003-unfair-camera-wire"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2024-main-misc-004",
+                  "id": "fortid-ctf-2024-main-misc-004",
                   "name": "Your_papers_please",
-                  "path": "competitions/fortid/2024/rounds/main/misc/004-your-papers-please",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/misc/004-your-papers-please",
                   "slug": "004-your-papers-please"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-001",
+                  "id": "fortid-ctf-2024-main-pwn-001",
                   "name": "A_Day_at_the_Races",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/001-a-day-at-the-races",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/001-a-day-at-the-races",
                   "slug": "001-a-day-at-the-races"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-002",
+                  "id": "fortid-ctf-2024-main-pwn-002",
                   "name": "Diamonds_and_Rust",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/002-diamonds-and-rust",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/002-diamonds-and-rust",
                   "slug": "002-diamonds-and-rust"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-003",
+                  "id": "fortid-ctf-2024-main-pwn-003",
                   "name": "Enough_with_the_averages",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/003-enough-with-the-averages",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/003-enough-with-the-averages",
                   "slug": "003-enough-with-the-averages"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-004",
+                  "id": "fortid-ctf-2024-main-pwn-004",
                   "name": "Heap_Peek_and_Poke",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/004-heap-peek-and-poke",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/004-heap-peek-and-poke",
                   "slug": "004-heap-peek-and-poke"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-005",
+                  "id": "fortid-ctf-2024-main-pwn-005",
                   "name": "Pwn_From_the_Past",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/005-pwn-from-the-past",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/005-pwn-from-the-past",
                   "slug": "005-pwn-from-the-past"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2024-main-pwn-006",
+                  "id": "fortid-ctf-2024-main-pwn-006",
                   "name": "Squeezing_Tightly_On_Arm",
-                  "path": "competitions/fortid/2024/rounds/main/pwn/006-squeezing-tightly-on-arm",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/pwn/006-squeezing-tightly-on-arm",
                   "slug": "006-squeezing-tightly-on-arm"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2024-main-rev-001",
+                  "id": "fortid-ctf-2024-main-rev-001",
                   "name": "Flagcheck",
-                  "path": "competitions/fortid/2024/rounds/main/rev/001-flagcheck",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/rev/001-flagcheck",
                   "slug": "001-flagcheck"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2024-main-rev-002",
+                  "id": "fortid-ctf-2024-main-rev-002",
                   "name": "Floo_Powder",
-                  "path": "competitions/fortid/2024/rounds/main/rev/002-floo-powder",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/rev/002-floo-powder",
                   "slug": "002-floo-powder"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2024-main-rev-003",
+                  "id": "fortid-ctf-2024-main-rev-003",
                   "name": "Safe_Rust",
-                  "path": "competitions/fortid/2024/rounds/main/rev/003-safe-rust",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/rev/003-safe-rust",
                   "slug": "003-safe-rust"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2024-main-rev-004",
+                  "id": "fortid-ctf-2024-main-rev-004",
                   "name": "The_Flag_is_Lit",
-                  "path": "competitions/fortid/2024/rounds/main/rev/004-the-flag-is-lit",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/rev/004-the-flag-is-lit",
                   "slug": "004-the-flag-is-lit"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2024-main-rev-005",
+                  "id": "fortid-ctf-2024-main-rev-005",
                   "name": "Vault",
-                  "path": "competitions/fortid/2024/rounds/main/rev/005-vault",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/rev/005-vault",
                   "slug": "005-vault"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2024-main-web-001",
+                  "id": "fortid-ctf-2024-main-web-001",
                   "name": "Mexico_City_Tour",
-                  "path": "competitions/fortid/2024/rounds/main/web/001-mexico-city-tour",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/web/001-mexico-city-tour",
                   "slug": "001-mexico-city-tour"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2024-main-web-002",
+                  "id": "fortid-ctf-2024-main-web-002",
                   "name": "Rnd_For_Data_Science",
-                  "path": "competitions/fortid/2024/rounds/main/web/002-rnd-for-data-science",
+                  "path": "competitions/fortid-ctf/2024/rounds/main/web/002-rnd-for-data-science",
                   "slug": "002-rnd-for-data-science"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/fortid/2024/rounds/main"
+              "path": "competitions/fortid-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
@@ -310,197 +310,197 @@
         {
           "divisions": [],
           "name": "FortID 2025",
-          "path": "competitions/fortid/2025",
+          "path": "competitions/fortid-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-001",
+                  "id": "fortid-ctf-2025-main-crypto-001",
                   "name": "Cascader",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/001-cascader",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/001-cascader",
                   "slug": "001-cascader"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-002",
+                  "id": "fortid-ctf-2025-main-crypto-002",
                   "name": "Crypto",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/002-crypto",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/002-crypto",
                   "slug": "002-crypto"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-003",
+                  "id": "fortid-ctf-2025-main-crypto-003",
                   "name": "Days_of_Yore",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/003-days-of-yore",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/003-days-of-yore",
                   "slug": "003-days-of-yore"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-004",
+                  "id": "fortid-ctf-2025-main-crypto-004",
                   "name": "Feeling_Lucky",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/004-feeling-lucky",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/004-feeling-lucky",
                   "slug": "004-feeling-lucky"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-005",
+                  "id": "fortid-ctf-2025-main-crypto-005",
                   "name": "Free_Candy",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/005-free-candy",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/005-free-candy",
                   "slug": "005-free-candy"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-006",
+                  "id": "fortid-ctf-2025-main-crypto-006",
                   "name": "Guessy",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/006-guessy",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/006-guessy",
                   "slug": "006-guessy"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2025-main-crypto-007",
+                  "id": "fortid-ctf-2025-main-crypto-007",
                   "name": "Prime_Genes",
-                  "path": "competitions/fortid/2025/rounds/main/crypto/007-prime-genes",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/crypto/007-prime-genes",
                   "slug": "007-prime-genes"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2025-main-misc-001",
+                  "id": "fortid-ctf-2025-main-misc-001",
                   "name": "Hard_Rock",
-                  "path": "competitions/fortid/2025/rounds/main/misc/001-hard-rock",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/misc/001-hard-rock",
                   "slug": "001-hard-rock"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2025-main-misc-002",
+                  "id": "fortid-ctf-2025-main-misc-002",
                   "name": "Meta_2.0",
-                  "path": "competitions/fortid/2025/rounds/main/misc/002-meta-2-0",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/misc/002-meta-2-0",
                   "slug": "002-meta-2-0"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2025-main-misc-003",
+                  "id": "fortid-ctf-2025-main-misc-003",
                   "name": "Misc",
-                  "path": "competitions/fortid/2025/rounds/main/misc/003-misc",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/misc/003-misc",
                   "slug": "003-misc"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2025-main-misc-004",
+                  "id": "fortid-ctf-2025-main-misc-004",
                   "name": "OSINT_Exam",
-                  "path": "competitions/fortid/2025/rounds/main/misc/004-osint-exam",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/misc/004-osint-exam",
                   "slug": "004-osint-exam"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-001",
+                  "id": "fortid-ctf-2025-main-pwn-001",
                   "name": "Deja_vu",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/001-deja-vu",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/001-deja-vu",
                   "slug": "001-deja-vu"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-002",
+                  "id": "fortid-ctf-2025-main-pwn-002",
                   "name": "Leaky_Key_Management",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/002-leaky-key-management",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/002-leaky-key-management",
                   "slug": "002-leaky-key-management"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-003",
+                  "id": "fortid-ctf-2025-main-pwn-003",
                   "name": "Michael_Scofield",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/003-michael-scofield",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/003-michael-scofield",
                   "slug": "003-michael-scofield"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-004",
+                  "id": "fortid-ctf-2025-main-pwn-004",
                   "name": "Protect_the_Environment",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/004-protect-the-environment",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/004-protect-the-environment",
                   "slug": "004-protect-the-environment"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-005",
+                  "id": "fortid-ctf-2025-main-pwn-005",
                   "name": "Pwn",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/005-pwn",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/005-pwn",
                   "slug": "005-pwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2025-main-pwn-006",
+                  "id": "fortid-ctf-2025-main-pwn-006",
                   "name": "Reverse_Polish_Pwn",
-                  "path": "competitions/fortid/2025/rounds/main/pwn/006-reverse-polish-pwn",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/pwn/006-reverse-polish-pwn",
                   "slug": "006-reverse-polish-pwn"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-001",
+                  "id": "fortid-ctf-2025-main-rev-001",
                   "name": "Birb",
-                  "path": "competitions/fortid/2025/rounds/main/rev/001-birb",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/001-birb",
                   "slug": "001-birb"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-002",
+                  "id": "fortid-ctf-2025-main-rev-002",
                   "name": "Church",
-                  "path": "competitions/fortid/2025/rounds/main/rev/002-church",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/002-church",
                   "slug": "002-church"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-003",
+                  "id": "fortid-ctf-2025-main-rev-003",
                   "name": "First_Steps",
-                  "path": "competitions/fortid/2025/rounds/main/rev/003-first-steps",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/003-first-steps",
                   "slug": "003-first-steps"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-004",
+                  "id": "fortid-ctf-2025-main-rev-004",
                   "name": "Rev",
-                  "path": "competitions/fortid/2025/rounds/main/rev/004-rev",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/004-rev",
                   "slug": "004-rev"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-005",
+                  "id": "fortid-ctf-2025-main-rev-005",
                   "name": "Rev_From_the_Past",
-                  "path": "competitions/fortid/2025/rounds/main/rev/005-rev-from-the-past",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/005-rev-from-the-past",
                   "slug": "005-rev-from-the-past"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2025-main-rev-006",
+                  "id": "fortid-ctf-2025-main-rev-006",
                   "name": "Skibidi_Toilet",
-                  "path": "competitions/fortid/2025/rounds/main/rev/006-skibidi-toilet",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/rev/006-skibidi-toilet",
                   "slug": "006-skibidi-toilet"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2025-main-web-001",
+                  "id": "fortid-ctf-2025-main-web-001",
                   "name": "EUD_A_I",
-                  "path": "competitions/fortid/2025/rounds/main/web/001-eud-a-i",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/web/001-eud-a-i",
                   "slug": "001-eud-a-i"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2025-main-web-002",
+                  "id": "fortid-ctf-2025-main-web-002",
                   "name": "Jey_is_not_my_son",
-                  "path": "competitions/fortid/2025/rounds/main/web/002-jey-is-not-my-son",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/web/002-jey-is-not-my-son",
                   "slug": "002-jey-is-not-my-son"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2025-main-web-003",
+                  "id": "fortid-ctf-2025-main-web-003",
                   "name": "Web",
-                  "path": "competitions/fortid/2025/rounds/main/web/003-web",
+                  "path": "competitions/fortid-ctf/2025/rounds/main/web/003-web",
                   "slug": "003-web"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/fortid/2025/rounds/main"
+              "path": "competitions/fortid-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
@@ -508,261 +508,261 @@
         {
           "divisions": [],
           "name": "FortID 2026",
-          "path": "competitions/fortid/2026",
+          "path": "competitions/fortid-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "fortid-2026-main-crypto-001",
+                  "id": "fortid-ctf-2026-main-crypto-001",
                   "name": "Baby_Crypto",
-                  "path": "competitions/fortid/2026/rounds/main/crypto/001-baby-crypto",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/crypto/001-baby-crypto",
                   "slug": "001-baby-crypto"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2026-main-crypto-002",
+                  "id": "fortid-ctf-2026-main-crypto-002",
                   "name": "DESBox",
-                  "path": "competitions/fortid/2026/rounds/main/crypto/002-desbox",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/crypto/002-desbox",
                   "slug": "002-desbox"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2026-main-crypto-003",
+                  "id": "fortid-ctf-2026-main-crypto-003",
                   "name": "Hacker_Cinema",
-                  "path": "competitions/fortid/2026/rounds/main/crypto/003-hacker-cinema",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/crypto/003-hacker-cinema",
                   "slug": "003-hacker-cinema"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2026-main-crypto-004",
+                  "id": "fortid-ctf-2026-main-crypto-004",
                   "name": "Hic_Sunt_Dracones",
-                  "path": "competitions/fortid/2026/rounds/main/crypto/004-hic-sunt-dracones",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/crypto/004-hic-sunt-dracones",
                   "slug": "004-hic-sunt-dracones"
                 },
                 {
                   "category": "crypto",
-                  "id": "fortid-2026-main-crypto-005",
+                  "id": "fortid-ctf-2026-main-crypto-005",
                   "name": "Human_RNG",
-                  "path": "competitions/fortid/2026/rounds/main/crypto/005-human-rng",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/crypto/005-human-rng",
                   "slug": "005-human-rng"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-001",
+                  "id": "fortid-ctf-2026-main-misc-001",
                   "name": "Baby_Misc",
-                  "path": "competitions/fortid/2026/rounds/main/misc/001-baby-misc",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/001-baby-misc",
                   "slug": "001-baby-misc"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-002",
+                  "id": "fortid-ctf-2026-main-misc-002",
                   "name": "EU_Gift",
-                  "path": "competitions/fortid/2026/rounds/main/misc/002-eu-gift",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/002-eu-gift",
                   "slug": "002-eu-gift"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-003",
+                  "id": "fortid-ctf-2026-main-misc-003",
                   "name": "Flag_from_the_Future",
-                  "path": "competitions/fortid/2026/rounds/main/misc/003-flag-from-the-future",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/003-flag-from-the-future",
                   "slug": "003-flag-from-the-future"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-004",
+                  "id": "fortid-ctf-2026-main-misc-004",
                   "name": "Rip_and_Tear",
-                  "path": "competitions/fortid/2026/rounds/main/misc/004-rip-and-tear",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/004-rip-and-tear",
                   "slug": "004-rip-and-tear"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-005",
+                  "id": "fortid-ctf-2026-main-misc-005",
                   "name": "Spill_the_Tea",
-                  "path": "competitions/fortid/2026/rounds/main/misc/005-spill-the-tea",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/005-spill-the-tea",
                   "slug": "005-spill-the-tea"
                 },
                 {
                   "category": "misc",
-                  "id": "fortid-2026-main-misc-006",
+                  "id": "fortid-ctf-2026-main-misc-006",
                   "name": "Tangled",
-                  "path": "competitions/fortid/2026/rounds/main/misc/006-tangled",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/misc/006-tangled",
                   "slug": "006-tangled"
                 },
                 {
                   "category": "osint",
-                  "id": "fortid-2026-main-osint-001",
+                  "id": "fortid-ctf-2026-main-osint-001",
                   "name": "Baby_OSINT",
-                  "path": "competitions/fortid/2026/rounds/main/osint/001-baby-osint",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/osint/001-baby-osint",
                   "slug": "001-baby-osint"
                 },
                 {
                   "category": "osint",
-                  "id": "fortid-2026-main-osint-002",
+                  "id": "fortid-ctf-2026-main-osint-002",
                   "name": "Breaking_News",
-                  "path": "competitions/fortid/2026/rounds/main/osint/002-breaking-news",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/osint/002-breaking-news",
                   "slug": "002-breaking-news"
                 },
                 {
                   "category": "osint",
-                  "id": "fortid-2026-main-osint-003",
+                  "id": "fortid-ctf-2026-main-osint-003",
                   "name": "Melankonimir",
-                  "path": "competitions/fortid/2026/rounds/main/osint/003-melankonimir",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/osint/003-melankonimir",
                   "slug": "003-melankonimir"
                 },
                 {
                   "category": "osint",
-                  "id": "fortid-2026-main-osint-004",
+                  "id": "fortid-ctf-2026-main-osint-004",
                   "name": "OSINT_Exam_II",
-                  "path": "competitions/fortid/2026/rounds/main/osint/004-osint-exam-ii",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/osint/004-osint-exam-ii",
                   "slug": "004-osint-exam-ii"
                 },
                 {
                   "category": "osint",
-                  "id": "fortid-2026-main-osint-005",
+                  "id": "fortid-ctf-2026-main-osint-005",
                   "name": "Peak_OSINT",
-                  "path": "competitions/fortid/2026/rounds/main/osint/005-peak-osint",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/osint/005-peak-osint",
                   "slug": "005-peak-osint"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-001",
+                  "id": "fortid-ctf-2026-main-pwn-001",
                   "name": "Baby_Pwn",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/001-baby-pwn",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/001-baby-pwn",
                   "slug": "001-baby-pwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-002",
+                  "id": "fortid-ctf-2026-main-pwn-002",
                   "name": "Editorial_Board",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/002-editorial-board",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/002-editorial-board",
                   "slug": "002-editorial-board"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-003",
+                  "id": "fortid-ctf-2026-main-pwn-003",
                   "name": "End_of_Life",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/003-end-of-life",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/003-end-of-life",
                   "slug": "003-end-of-life"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-004",
+                  "id": "fortid-ctf-2026-main-pwn-004",
                   "name": "Fortune_Teller",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/004-fortune-teller",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/004-fortune-teller",
                   "slug": "004-fortune-teller"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-005",
+                  "id": "fortid-ctf-2026-main-pwn-005",
                   "name": "GDB_SaaS",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/005-gdb-saas",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/005-gdb-saas",
                   "slug": "005-gdb-saas"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-006",
+                  "id": "fortid-ctf-2026-main-pwn-006",
                   "name": "Sticker_Booth",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/006-sticker-booth",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/006-sticker-booth",
                   "slug": "006-sticker-booth"
                 },
                 {
                   "category": "pwn",
-                  "id": "fortid-2026-main-pwn-007",
+                  "id": "fortid-ctf-2026-main-pwn-007",
                   "name": "String_Peek_and_Poke",
-                  "path": "competitions/fortid/2026/rounds/main/pwn/007-string-peek-and-poke",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/pwn/007-string-peek-and-poke",
                   "slug": "007-string-peek-and-poke"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-001",
+                  "id": "fortid-ctf-2026-main-rev-001",
                   "name": "Baby_Rev",
-                  "path": "competitions/fortid/2026/rounds/main/rev/001-baby-rev",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/001-baby-rev",
                   "slug": "001-baby-rev"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-002",
+                  "id": "fortid-ctf-2026-main-rev-002",
                   "name": "Checksum",
-                  "path": "competitions/fortid/2026/rounds/main/rev/002-checksum",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/002-checksum",
                   "slug": "002-checksum"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-003",
+                  "id": "fortid-ctf-2026-main-rev-003",
                   "name": "Crypto_Wallet",
-                  "path": "competitions/fortid/2026/rounds/main/rev/003-crypto-wallet",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/003-crypto-wallet",
                   "slug": "003-crypto-wallet"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-004",
+                  "id": "fortid-ctf-2026-main-rev-004",
                   "name": "Cubism",
-                  "path": "competitions/fortid/2026/rounds/main/rev/004-cubism",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/004-cubism",
                   "slug": "004-cubism"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-005",
+                  "id": "fortid-ctf-2026-main-rev-005",
                   "name": "Meteor_Shower",
-                  "path": "competitions/fortid/2026/rounds/main/rev/005-meteor-shower",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/005-meteor-shower",
                   "slug": "005-meteor-shower"
                 },
                 {
                   "category": "rev",
-                  "id": "fortid-2026-main-rev-006",
+                  "id": "fortid-ctf-2026-main-rev-006",
                   "name": "Paint_me_a_Flag",
-                  "path": "competitions/fortid/2026/rounds/main/rev/006-paint-me-a-flag",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/rev/006-paint-me-a-flag",
                   "slug": "006-paint-me-a-flag"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2026-main-web-001",
+                  "id": "fortid-ctf-2026-main-web-001",
                   "name": "Baby_Web",
-                  "path": "competitions/fortid/2026/rounds/main/web/001-baby-web",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/web/001-baby-web",
                   "slug": "001-baby-web"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2026-main-web-002",
+                  "id": "fortid-ctf-2026-main-web-002",
                   "name": "Do_You_Know_Lika",
-                  "path": "competitions/fortid/2026/rounds/main/web/002-do-you-know-lika",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/web/002-do-you-know-lika",
                   "slug": "002-do-you-know-lika"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2026-main-web-003",
+                  "id": "fortid-ctf-2026-main-web-003",
                   "name": "Doctor_Bye_Bye",
-                  "path": "competitions/fortid/2026/rounds/main/web/003-doctor-bye-bye",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/web/003-doctor-bye-bye",
                   "slug": "003-doctor-bye-bye"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2026-main-web-004",
+                  "id": "fortid-ctf-2026-main-web-004",
                   "name": "King_Admin",
-                  "path": "competitions/fortid/2026/rounds/main/web/004-king-admin",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/web/004-king-admin",
                   "slug": "004-king-admin"
                 },
                 {
                   "category": "web",
-                  "id": "fortid-2026-main-web-005",
+                  "id": "fortid-ctf-2026-main-web-005",
                   "name": "Ultimative_PHP",
-                  "path": "competitions/fortid/2026/rounds/main/web/005-ultimative-php",
+                  "path": "competitions/fortid-ctf/2026/rounds/main/web/005-ultimative-php",
                   "slug": "005-ultimative-php"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/fortid/2026/rounds/main"
+              "path": "competitions/fortid-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "fortid",
+      "id": "fortid-ctf",
       "name": "FortID",
-      "path": "competitions/fortid"
+      "path": "competitions/fortid-ctf"
     }
   ],
   "schema_version": "1.0"

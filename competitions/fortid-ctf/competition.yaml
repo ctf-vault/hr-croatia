@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: fortid-ctf
+name: FortID
+country: HR
+organizer:
+  name: TBTL
+  website: null
+website: https://ctf.fortid.com/
+description: FortID is a capture-the-flag competition organised by TBTL. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/951/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2002
+  url: https://ctftime.org/event/2002/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2324
+  url: https://ctftime.org/event/2324/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2893
+  url: https://ctftime.org/event/2893/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3440
+  url: https://ctftime.org/event/3440/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FortID
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
